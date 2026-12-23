@@ -42,7 +42,7 @@ On each scheduled or manually requested run:
 4. Check open pull requests for an existing proposal covering the same updates.
    If a proposal already covers them, use `noop` with a reason.
 5. Update only `site/content/github-info.md` and use `create-pull-request` to
-   propose the changes for Mona to review. Summarize the updates and sources in
+   open a pull request for Mona to review. Summarize the updates and sources in
    the pull request. Never push directly to the main branch.
 
 If there are no meaningful updates, use `noop` with a reason. If required files
